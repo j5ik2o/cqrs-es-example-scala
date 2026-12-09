@@ -34,6 +34,8 @@ jobs:
           persist-credentials: false
       - name: Test the test merge resolution
         run: node --test .github/scripts/pr-test-merge.test.mjs
+      - name: Test the Review Thread Resolution triggers
+        run: node --test .github/scripts/review-thread-resolution.test.mjs
       # Check the current base tip and PR head, not the event's base SHA.
       - name: Resolve the PR's test merge
         id: resolve
